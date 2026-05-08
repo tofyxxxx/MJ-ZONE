@@ -1,0 +1,11 @@
+{
+  "name": "mj-zone-bot",
+  "version": "1.0.0",
+  "main": "discord_bot.js",
+  "scripts": {
+    "start": "node discord_bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.0.0"
+  }
+}
